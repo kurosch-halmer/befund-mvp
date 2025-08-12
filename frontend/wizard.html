@@ -1,0 +1,17 @@
+
+<!doctype html><meta charset="utf-8"><title>Befund Wizard</title>
+<body style="font-family:system-ui;padding:20px;max-width:800px;margin:auto">
+<h1>Befund Wizard</h1>
+<p>Einfaches Test-Frontend: erzeugt JSON und rendert via <code>/api/render</code>.</p>
+<button onclick="render()">Test Render (Echo)</button>
+<pre id="out"></pre>
+<script>
+async function render(){
+  const payload = { templateKey:"templates/kardiologie_echo.docx",
+    data:{ patient_name:"Max Mustermann", date:"2025-08-12", exam_type:"Echo", echo_type:"TTE", assessment:"OK" } };
+  const res = await fetch('http://localhost:8080/api/render', { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(payload)});
+  const j = await res.json(); document.getElementById('out').textContent = JSON.stringify(j,null,2);
+  if(j.url) window.open(j.url,'_blank');
+}
+</script>
+</body>

@@ -1,0 +1,8 @@
+{
+  "patient_name": "Erika Beispiel",
+  "date": "2025-08-12",
+  "dialysis_type": "HD",
+  "duration_hr": 4,
+  "uf_volume": 2.0,
+  "assessment_plan": "..."
+}

@@ -1,0 +1,20 @@
+
+server:
+  port: 8080
+
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: update
+  datasource:
+    driver-class-name: org.postgresql.Driver
+
+app:
+  minio:
+    bucket: ${MINIO_BUCKET:befund}
+    endpoint: ${MINIO_ENDPOINT:http://localhost:9000}
+    publicUrl: ${MINIO_PUBLIC_URL:}
+    accessKey: ${MINIO_ACCESS_KEY:minio}
+    secretKey: ${MINIO_SECRET_KEY:minio12345}
+  kafka:
+    bootstrap: ${KAFKA_BOOTSTRAP_SERVERS:localhost:9092}

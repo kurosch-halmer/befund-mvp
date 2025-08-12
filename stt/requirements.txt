@@ -1,0 +1,6 @@
+fastapi==0.115.0
+uvicorn==0.30.5
+minio==7.2.7
+confluent-kafka==2.5.3
+pydantic==2.8.2
+faster-whisper==1.0.3

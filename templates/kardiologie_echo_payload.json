@@ -1,0 +1,7 @@
+{
+  "patient_name": "Max Mustermann",
+  "date": "2025-08-12",
+  "exam_type": "Echo",
+  "echo_type": "TTE",
+  "assessment": "OK"
+}
